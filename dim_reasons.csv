@@ -1,0 +1,8 @@
+Reason_Code,Reason,Downtime_Type
+R01,Mechanical Failure,Unplanned
+R02,Electrical Fault,Unplanned
+R03,Material Shortage,Unplanned
+R04,Changeover,Planned
+R05,Cleaning,Planned
+R06,Preventive Maintenance,Planned
+R07,Quality Hold,Unplanned

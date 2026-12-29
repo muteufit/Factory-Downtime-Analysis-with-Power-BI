@@ -1,0 +1,13 @@
+Machine_ID,Machine_Name,Line
+M01,Mixer A,Line 1
+M02,Filler A,Line 1
+M03,Capper A,Line 1
+M04,Labeler A,Line 1
+M05,Mixer B,Line 2
+M06,Filler B,Line 2
+M07,Capper B,Line 2
+M08,Labeler B,Line 2
+M09,Mixer C,Line 3
+M10,Filler C,Line 3
+M11,Capper C,Line 3
+M12,Labeler C,Line 3
