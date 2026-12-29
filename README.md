@@ -61,6 +61,9 @@ DIVIDE(
 ## Screenshots
 <img width="1297" height="731" alt="image" src="https://github.com/user-attachments/assets/1e3b0c79-55b3-4faa-b1fc-15e559afee89" />
 
+<img width="1297" height="722" alt="image" src="https://github.com/user-attachments/assets/b52afc06-be24-4f10-8ca9-b83d11cf0752" />
+
+
 
 ## How to reproduce
 1. Download the three CSV files.
